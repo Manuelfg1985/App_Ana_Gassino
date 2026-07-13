@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "780497728335",
+    "project_id": "pagos-ana-gassino",
+    "storage_bucket": "pagos-ana-gassino.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780497728335:android:92d6e118c2215ac1534b3a",
+        "android_client_info": {
+          "package_name": "com.example.pagos_ana_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATBrmkqnkcC4sTE4d2PzpTJbHiwQeNJCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
